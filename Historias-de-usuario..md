@@ -8,3 +8,4 @@
 | HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | [Ver historia](https://github.com/apohies/vynilapp-misw4203/wiki/HU06) ||
 | HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | [Ver historia](https://github.com/apohies/vynilapp-misw4203/wiki/HU07) ||
 | HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | [Ver historia](https://github.com/apohies/vynilapp-misw4203/wiki/HU08) ||
+| HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. ||
