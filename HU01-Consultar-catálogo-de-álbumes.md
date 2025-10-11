@@ -33,5 +33,4 @@ El usuario visitante debe poder acceder a una vista del catálogo sin necesidad 
 
 ## Recursos
 
-- [Lorem ipsum dolor](enlace-ejemplo)
-- [Consectetur adipiscing elit](enlace-ejemplo)
+N/A
