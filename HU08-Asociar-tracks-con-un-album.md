@@ -1,10 +1,10 @@
-# Historia de Usuario: Lorem Ipsum Dolor Sit
+# Historia de Usuario: Asociar tracks con un album
 
 ## Descripción
 
-**Como** [tipo de usuario]  
-**Quiero** [realizar alguna acción]  
-**Para** [obtener algún beneficio]
+**Como** coleccionista
+**Quiero** agregar tracks a un album
+**Para** actualiazar el catalogo
 
 ---
 
