@@ -9,28 +9,19 @@
 
 ## Descripción Detallada
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Se debe poder agregar un album al listado de albums
+Debo poder entrar a la creacion de un album desde el listado, dando click
+Se debe abrir el formulario de nuevo album, debe poder dejar agregar la informacion relacionada
+Imagen, Nombre, Descripcion, Fecha, Artistas.
 
 ---
 
 ## Criterios de Aceptación
 
-- [ ] **Criterio uno**: Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor
-- [ ] **Criterio dos**: Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi
-- [ ] **Criterio tres**: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-- [ ] **Criterio cuatro**: Excepteur sint occaecat cupidatat non proident sunt in culpa
-- [ ] **Criterio cinco**: Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-- [ ] **Criterio seis**: At vero eos et accusamus et iusto odio dignissimos ducimus
-
----
-
-## Notas Adicionales
-
-- Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
-- Ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud
-- Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
-
----
+- [ ] **Criterio uno**: Se debe poder entrar a la creacion del album desde listado de albums
+- [ ] **Criterio dos**: Deben poderse ver lo siguientes campos: Imagen, nombre, descripcion, fecha, artistas
+- [ ] **Criterio cinco**: Debe existir un boton Guardar que creara el nuevo album
+- [ ] **Criterio seis**: Debe existir un boton cancelar, si existen cambios debe preguntar si el usuario esta seguro de rechazar sus cambios
 
 ## Recursos
 
