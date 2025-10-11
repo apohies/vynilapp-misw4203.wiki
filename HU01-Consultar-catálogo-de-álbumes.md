@@ -1,4 +1,4 @@
-# Historia de Usuario: Lorem Ipsum Dolor Sit
+# Historia de Usuario: Consultar catálogo de álbumes
 
 ## Descripción
 
