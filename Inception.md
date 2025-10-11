@@ -1,7 +1,7 @@
-# Contrato de trabajo del equipo
+# Inception
 
-
-## video Inception. [semana1](https://youtu.be/6hqwCNoN8DQ)
+## Video de reunión semana 1. 
+[semana1](https://youtu.be/6hqwCNoN8DQ)
 
 
 ## Integrantes
@@ -44,3 +44,17 @@ La integración del código a la rama principal se realizará por medio de pull 
 ### Sesiones de revisión grupal
 
 Antes de las entregas de cada uno de los ciclos de trabajo se realizarán reuniones grupales de revisión para revisar los entregables del ciclo. El objetivo de estas reuniones es garantizar que se esté realizando una entrega con calidad y altos estándares respecto a lo requerido por el equipo del curso. Una vez que todos los miembros del equipo estén de acuerdo con los entregables a presentar se realizará el envío.
+
+### Descargar contrato en formato PDF
+[Contrato de equipo.pdf](https://github.com/user-attachments/files/22867488/Contrato.de.equipo.pdf)
+
+## Planeación:
+
+|Sprint| Historias de usuario a desarrollar|
+|------|-----------------------------------|
+|Sprint 1|HU01, HU02, HU03, HU04           |
+|Sprint 2|HU05, HU05, HU07, HU08           |
+|Sprint 3|HU09                             |
+
+## Detalle de historias de usuario
+* El detalle de las historias de usuario seleccionadas por el equipo puede ser consultado [aquí](https://github.com/apohies/vynilapp-misw4203/wiki/Historias-de-usuario.)
