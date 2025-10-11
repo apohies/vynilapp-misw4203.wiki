@@ -10,28 +10,19 @@
 
 ## Descripción Detallada
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+En el listado de albums, debe existir la opcion de seleccionar un album y poder agregar tracks al mismos, se debe poder selecionar almenos 1 track para agregar al album.
 
 ---
 
 ## Criterios de Aceptación
 
-- [ ] **Criterio uno**: Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor
-- [ ] **Criterio dos**: Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi
-- [ ] **Criterio tres**: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-- [ ] **Criterio cuatro**: Excepteur sint occaecat cupidatat non proident sunt in culpa
-- [ ] **Criterio cinco**: Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-- [ ] **Criterio seis**: At vero eos et accusamus et iusto odio dignissimos ducimus
-
+- [ ] **Criterio uno**: Se debe abrir el formulario de agregar tracks atravez del listado de albums, selecciondo 1 album.
+- [ ] **Criterio dos**: Se debe mostrar un listado de trackis disponibles a agregar al album
+- [ ] **Criterio tres**: Los tracks se deben diferenciar de los que ya estan agregados al album, en otro listado de tracks.
+- [ ] **Criterio cuatro**: El boton guardar debe validar si el usuario hizo algun cambio antes de guardar.
+- [ ] **Criterio cinco**: El boton cancelar debe valdiar si el usuario hizo algun cambio, si si mostrar un mensaje para confirmar la accion.
 ---
 
-## Notas Adicionales
-
-- Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
-- Ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud
-- Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
-
----
 
 ## Recursos
 
