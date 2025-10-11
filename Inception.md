@@ -1,5 +1,9 @@
 # Contrato de trabajo del equipo
 
+
+## video Inception.
+
+[semana1](https://youtu.be/6hqwCNoN8DQ)
 ## Integrantes
 
 | Nombres | Apellidos | Correo | Usuario de Github |
