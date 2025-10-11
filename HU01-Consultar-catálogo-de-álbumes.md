@@ -10,7 +10,7 @@
 
 ## Descripción Detallada
 
-El usuario visitante debe poder acceder a una vista del catálogo sin necesidad de iniciar sesión o crear una cuenta. Desde esta vista, podrá visualizar los álbumes disponibles con información básica y opciones que faciliten su exploración, selección y posible registro futuro.
+El usuario visitante debe poder acceder a una vista del catálogo sin necesidad de iniciar sesión o crear una cuenta. Desde esta vista, podrá visualizar los álbumes disponibles con información básica y opciones que faciliten su exploración.
 
 ---
 
