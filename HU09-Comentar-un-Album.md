@@ -10,18 +10,17 @@
 
 ## Descripción Detallada
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+En el listado de albums, debe existir una opcion para agregar comentarios a un album, el cual me podra dejar agregar un texto con maximo 255.
 
 ---
 
 ## Criterios de Aceptación
 
-- [ ] **Criterio uno**: Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor
-- [ ] **Criterio dos**: Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi
-- [ ] **Criterio tres**: Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-- [ ] **Criterio cuatro**: Excepteur sint occaecat cupidatat non proident sunt in culpa
-- [ ] **Criterio cinco**: Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-- [ ] **Criterio seis**: At vero eos et accusamus et iusto odio dignissimos ducimus
+- [ ] **Criterio uno**: El listado del albums debe tener la opcion de agregar comentarios
+- [ ] **Criterio dos**: El comentario debe ser maximo un texto de 255 caracteres
+- [ ] **Criterio tres**: Debe tener un boton guardar
+- [ ] **Criterio cuatro**: Debe tener un boton cancelar
+- [ ] **Criterio cinco**: Se deben mostrar el listado de comentarios en orden ASC en la seccion.
 
 ---
 
