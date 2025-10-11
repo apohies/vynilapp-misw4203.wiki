@@ -1,10 +1,9 @@
-# Historia de Usuario: Lorem Ipsum Dolor Sit
+# Historia de Usuario: Crear un album
 
 ## Descripción
 
-**Como** [tipo de usuario]  
-**Quiero** [realizar alguna acción]  
-**Para** [obtener algún beneficio]
+**Como** coleccionista
+**Quiero** agregar un album al listado
 
 ---
 
