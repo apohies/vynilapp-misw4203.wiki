@@ -1,10 +1,10 @@
-# Historia de Usuario: Lorem Ipsum Dolor Sit
+# Historia de Usuario: Comentar un Album
 
 ## Descripción
 
-**Como** [tipo de usuario]  
-**Quiero** [realizar alguna acción]  
-**Para** [obtener algún beneficio]
+**Como** Coleccionista
+**Quiero** comentar un album
+**Para** dar a conocer mi opinion
 
 ---
 
