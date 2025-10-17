@@ -14,4 +14,7 @@
 - [HU-07](https://github.com/apohies/vynilapp-misw4203/wiki/HU07-Crear-un-album)
 - [HU-08](https://github.com/apohies/vynilapp-misw4203/wiki/HU08-Asociar-tracks-con-un-album)
 - [HU-09](https://github.com/apohies/vynilapp-misw4203/wiki/HU09-Comentar-un-Album)
+
+## Diseño
+- Figma (WIP)
                        
