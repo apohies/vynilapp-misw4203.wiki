@@ -52,7 +52,7 @@ Antes de las entregas de cada uno de los ciclos de trabajo se realizarán reunio
 
 |Sprint| Historias de usuario a desarrollar|
 |------|-----------------------------------|
-|Sprint 1|HU01, HU02, HU03, HU04           |
+|Sprint 1|[HU01](https://github.com/apohies/vynilapp-misw4203/wiki/HU01-Consultar-cat%C3%A1logo-de-%C3%A1lbumes), HU02, HU03, HU04           |
 |Sprint 2|HU05, HU05, HU07, HU08           |
 |Sprint 3|HU09                             |
 
