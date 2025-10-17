@@ -1,9 +1,13 @@
-[HU01](https://github.com/apohies/vynilapp-misw4203/wiki/HU01-Consultar-cat%C3%A1logo-de-%C3%A1lbumes)
-[HU02](https://github.com/apohies/vynilapp-misw4203/wiki/HU02-Consultar-la-informaci%C3%B3n-detallada-de-un-%C3%A1lbum)
-[HU03](https://github.com/apohies/vynilapp-misw4203/wiki/HU03)
-[HU04](https://github.com/apohies/vynilapp-misw4203/wiki/HU04)
-[HU05](https://github.com/apohies/vynilapp-misw4203/wiki/HU05-Consultar-listado-de-colecionistas)
-[HU06](https://github.com/apohies/vynilapp-misw4203/wiki/HU06-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista)
-[HU07](https://github.com/apohies/vynilapp-misw4203/wiki/HU07-Crear-un-album)
-[HU08](https://github.com/apohies/vynilapp-misw4203/wiki/HU08-Asociar-tracks-con-un-album)           
-[HU09](https://github.com/apohies/vynilapp-misw4203/wiki/HU09-Comentar-un-Album)                             
+## 📚 Documentación
+
+### Historias de Usuario
+- [[HU01-Consultar-cat%C3%A1logo-de-%C3%A1lbumes]]
+- [[HU02-Consultar-la-informaci%C3%B3n-detallada-de-un-%C3%A1lbum]]
+- [[HU03]]
+- [[HU04]]
+- [[HU05-Consultar-listado-de-colecionistas]]
+- [[HU06-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista]]
+- [[HU07-Crear-un-album]]
+- [[HU08-Asociar-tracks-con-un-album]]
+- [[HU09-Comentar-un-Album]]
+                       
