@@ -52,9 +52,9 @@ Antes de las entregas de cada uno de los ciclos de trabajo se realizarán reunio
 
 |Sprint| Historias de usuario a desarrollar|
 |------|-----------------------------------|
-|Sprint 1|[HU01](https://github.com/apohies/vynilapp-misw4203/wiki/HU01-Consultar-cat%C3%A1logo-de-%C3%A1lbumes), (HU02)[https://github.com/apohies/vynilapp-misw4203/wiki/HU02-Consultar-la-informaci%C3%B3n-detallada-de-un-%C3%A1lbum], (HU03)[https://github.com/apohies/vynilapp-misw4203/wiki/HU03], (HU04)[https://github.com/apohies/vynilapp-misw4203/wiki/HU04]           |
-|Sprint 2|(HU05)[https://github.com/apohies/vynilapp-misw4203/wiki/HU05-Consultar-listado-de-colecionistas], (HU05)[https://github.com/apohies/vynilapp-misw4203/wiki/HU06-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista], (HU07)[https://github.com/apohies/vynilapp-misw4203/wiki/HU07-Crear-un-album], (HU08)[https://github.com/apohies/vynilapp-misw4203/wiki/HU08-Asociar-tracks-con-un-album]           |
-|Sprint 3|(HU09)[https://github.com/apohies/vynilapp-misw4203/wiki/HU09-Comentar-un-Album]                             |
+|Sprint 1|[HU01](https://github.com/apohies/vynilapp-misw4203/wiki/HU01-Consultar-cat%C3%A1logo-de-%C3%A1lbumes), [HU02](https://github.com/apohies/vynilapp-misw4203/wiki/HU02-Consultar-la-informaci%C3%B3n-detallada-de-un-%C3%A1lbum), [HU03](https://github.com/apohies/vynilapp-misw4203/wiki/HU03), [HU04](https://github.com/apohies/vynilapp-misw4203/wiki/HU04)           |
+|Sprint 2|[HU05](https://github.com/apohies/vynilapp-misw4203/wiki/HU05-Consultar-listado-de-colecionistas), [HU05](https://github.com/apohies/vynilapp-misw4203/wiki/HU06-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista), [HU07](https://github.com/apohies/vynilapp-misw4203/wiki/HU07-Crear-un-album), [HU08](https://github.com/apohies/vynilapp-misw4203/wiki/HU08-Asociar-tracks-con-un-album)           |
+|Sprint 3|[HU09](https://github.com/apohies/vynilapp-misw4203/wiki/HU09-Comentar-un-Album)                             |
 
 ## Detalle de historias de usuario
 * El detalle de las historias de usuario seleccionadas por el equipo puede ser consultado [aquí](https://github.com/apohies/vynilapp-misw4203/wiki/Historias-de-usuario.)
