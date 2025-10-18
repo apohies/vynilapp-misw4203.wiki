@@ -27,7 +27,9 @@
 
 ### Weekly meetings
 
-El equipo se reunirá 1 vez a la semana los días lunes de 8-9PM para realizar la revisión de los entregables de la semana y la distribución de tareas correspondiente a los mismos. Las reuniones serán realizadas por medio de la herramienta google meet. En caso de que algún miembro del equipo no pueda asistir, deberá avisar con 24 horas de antelación para poder buscar espacios alternativos.
+El equipo se reunirá los días lunes de 6–6:30 pm en una sesión para aclarar dudas del proyecto con algunos stakeholders del producto.
+
+Adicional a eso también habrá otra reunión los días lunes de 8–9 pm para realizar la revisión de los entregables de la semana y la distribución de tareas correspondientes a los mismos. Las reuniones serán realizadas por medio de la herramienta Google Meet. En caso de que algún miembro del equipo no pueda asistir, deberá avisar con 24 horas de antelación para poder buscar espacios alternativos.
 
 ### WIP updates
 
