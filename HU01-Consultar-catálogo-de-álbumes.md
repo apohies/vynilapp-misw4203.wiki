@@ -39,5 +39,5 @@ N/A
 
 ## Links
 
-- [Diseño](https://www.figma.com/design/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=302-279&m=dev)
+- [UI Flow](https://www.figma.com/proto/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=302-279&t=Xfj8KptQVoCSVnWC-9&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=302%3A279&show-proto-sidebar=1)
 - [Issue](https://github.com/users/apohies/projects/6?pane=issue&itemId=134186681&issue=apohies%7Cvynilapp-misw4203%7C10)
