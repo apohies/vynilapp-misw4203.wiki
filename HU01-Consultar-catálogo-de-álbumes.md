@@ -2,7 +2,7 @@
 
 ## Sprint Points
 
-- 8
+- 5
 
 ## Descripción
 
