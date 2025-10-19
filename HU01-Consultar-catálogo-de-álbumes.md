@@ -34,3 +34,10 @@ El usuario visitante debe poder acceder a una vista del catálogo sin necesidad 
 ## Recursos
 
 N/A
+
+---
+
+## Links
+
+- [Diseño](https://www.figma.com/design/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=302-279&m=dev)
+- [Issue](https://github.com/users/apohies/projects/6?pane=issue&itemId=134186681&issue=apohies%7Cvynilapp-misw4203%7C10)
