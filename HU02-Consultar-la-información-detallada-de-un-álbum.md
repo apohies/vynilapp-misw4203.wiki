@@ -32,3 +32,10 @@ El usuario visitante que explora el catálogo puede seleccionar un álbum y acce
 ## Recursos
 
 N/A
+
+---
+
+## Links
+
+- [Diseño](https://www.figma.com/design/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=302-781&m=dev)
+- [Issue](https://github.com/users/apohies/projects/6/views/1?pane=issue&itemId=134186752&issue=apohies%7Cvynilapp-misw4203%7C11)
