@@ -1,5 +1,9 @@
 # Historia de Usuario: Consultar la información detallada de un álbum
 
+## Sprint points
+
+- 8
+
 ## Descripción
 
 **Como** usuario visitante  
