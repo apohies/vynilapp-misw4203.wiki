@@ -1,5 +1,9 @@
 # Historia de Usuario: Consultar catálogo de álbumes
 
+## Sprint Points
+
+- 8
+
 ## Descripción
 
 **Como** usuario visitante  
