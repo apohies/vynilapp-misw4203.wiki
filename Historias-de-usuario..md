@@ -19,3 +19,6 @@
 | 5 | De complejidad media, puede requerir coordinación o validación. | 6 – 9 h |
 | 8 | Grande, involucra varios componentes o pruebas extensas. | 10 – 14 h |
 | 13 | Muy grande, incierta o con dependencias cruzadas. | 15 – 20 h (o más) |
+
+### Tablero de trabajo
+* Ver en [Github](https://github.com/users/apohies/projects/6)
