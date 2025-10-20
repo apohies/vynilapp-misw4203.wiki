@@ -25,7 +25,8 @@ En el listado de albums, debe existir la opcion de seleccionar un album y poder 
 
 ### Crear Album
 
-<img width="325" height="740" alt="image" src="https://github.com/user-attachments/assets/7c9d55f2-6a50-45a0-85b6-318f2a0c3bac" />
+<img width="467" height="872" alt="image" src="https://github.com/user-attachments/assets/95fd1394-3a85-4233-b941-47c972ae53f6" />
+
 
 
 - [UI Flow](https://www.figma.com/proto/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=302-781&p=f&t=XZhitJpgjmBAAbXT-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=302%3A279&show-proto-sidebar=1)
