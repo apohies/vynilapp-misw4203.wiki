@@ -23,7 +23,6 @@ En el listado de albums, debe existir la opcion de seleccionar un album y poder 
 
 ## Links
 
-### Crear Album
 
 <img width="467" height="872" alt="image" src="https://github.com/user-attachments/assets/95fd1394-3a85-4233-b941-47c972ae53f6" />
 
