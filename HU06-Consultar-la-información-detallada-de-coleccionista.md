@@ -21,6 +21,11 @@ Como usuario visitante quiero ver el detalle de un coleccionista para conocer su
 
 ---
 
-## Recursos
-- [Lorem ipsum dolor](enlace-ejemplo)
-- [Consectetur adipiscing elit](enlace-ejemplo)
+## Links
+
+<img width="453" height="901" alt="image" src="https://github.com/user-attachments/assets/8fedfc9e-31b5-4921-bb98-b046321eb621" />
+
+
+
+- [UI Flow](https://www.figma.com/proto/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=302-1049&p=f&t=XZhitJpgjmBAAbXT-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=302%3A279&show-proto-sidebar=1)
+- [Issue](https://github.com/users/apohies/projects/6/views/1?pane=issue&itemId=134187061&issue=apohies%7Cvynilapp-misw4203%7C15)
