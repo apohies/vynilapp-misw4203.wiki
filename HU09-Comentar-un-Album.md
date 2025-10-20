@@ -32,7 +32,14 @@ En el listado de albums, debe existir una opcion para agregar comentarios a un a
 
 ---
 
-## Recursos
+## Links
 
-- [Lorem ipsum dolor](enlace-ejemplo)
-- [Consectetur adipiscing elit](enlace-ejemplo)
+### Crear Album
+
+<img width="495" height="848" alt="image" src="https://github.com/user-attachments/assets/28afee98-909d-4ce1-bb82-64bbf9536605" />
+<img width="463" height="866" alt="image" src="https://github.com/user-attachments/assets/3ed88bb5-c81a-4043-9ea9-ef2cad08388c" />
+
+
+
+- [UI Flow](https://www.figma.com/proto/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=306-246&p=f&t=XZhitJpgjmBAAbXT-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=302%3A279&show-proto-sidebar=1)
+- [Issue](https://github.com/users/apohies/projects/6/views/1?pane=issue&itemId=134187295&issue=apohies%7Cvynilapp-misw4203%7C18)
