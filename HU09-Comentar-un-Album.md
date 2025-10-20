@@ -19,8 +19,7 @@ En el listado de albums, debe existir una opcion para agregar comentarios a un a
 - [ ] **Criterio uno**: El listado del albums debe tener la opcion de agregar comentarios
 - [ ] **Criterio dos**: El comentario debe ser maximo un texto de 255 caracteres
 - [ ] **Criterio tres**: Debe tener un boton guardar
-- [ ] **Criterio cuatro**: Debe tener un boton cancelar
-- [ ] **Criterio cinco**: Se deben mostrar el listado de comentarios en orden ASC en la seccion.
+- [ ] **Criterio cuatro**: Se deben mostrar el listado de comentarios en orden ASC en la seccion.
 
 ---
 
