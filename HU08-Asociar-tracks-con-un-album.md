@@ -16,15 +16,17 @@ En el listado de albums, debe existir la opcion de seleccionar un album y poder 
 
 ## Criterios de Aceptación
 
-- [ ] **Criterio uno**: Se debe abrir el formulario de agregar tracks atravez del listado de albums, selecciondo 1 album.
+- [ ] **Criterio uno**: En el detalle del album debe haber un boton que diga Agregar nueva cancion
 - [ ] **Criterio dos**: Se debe mostrar un listado de trackis disponibles a agregar al album
-- [ ] **Criterio tres**: Los tracks se deben diferenciar de los que ya estan agregados al album, en otro listado de tracks.
-- [ ] **Criterio cuatro**: El boton guardar debe validar si el usuario hizo algun cambio antes de guardar.
-- [ ] **Criterio cinco**: El boton cancelar debe valdiar si el usuario hizo algun cambio, si si mostrar un mensaje para confirmar la accion.
+- [ ] **Criterio tres**: Al seleccionar el track se debe redirigir al detalle del album con la nueva cancion agregada
 ---
 
+## Links
 
-## Recursos
+### Crear Album
 
-- [Lorem ipsum dolor](enlace-ejemplo)
-- [Consectetur adipiscing elit](enlace-ejemplo)
+<img width="325" height="740" alt="image" src="https://github.com/user-attachments/assets/7c9d55f2-6a50-45a0-85b6-318f2a0c3bac" />
+
+
+- [UI Flow](https://www.figma.com/proto/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=302-781&p=f&t=XZhitJpgjmBAAbXT-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=302%3A279&show-proto-sidebar=1)
+- [Issue](https://github.com/users/apohies/projects/6/views/1?pane=issue&itemId=134187198&issue=apohies%7Cvynilapp-misw4203%7C17)
