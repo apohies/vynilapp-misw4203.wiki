@@ -23,4 +23,5 @@
 
 ## Diseño
 - [Figma](https://www.figma.com/proto/f2HzPu4iXzNS79KWFG10p9/VINILOS-UNIANDES?node-id=0-1&p=f&t=9f369i2WxBRia18q-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=302%3A279&show-proto-sidebar=1)
+- [Arquitectonico](https://github.com/apohies/vynilapp-misw4203/wiki/Diseno-arquitectonico)
                        
