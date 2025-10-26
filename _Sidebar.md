@@ -27,5 +27,5 @@
 
 ## Documentos
 
-- [Estrategia de pruebas](https://docs.google.com/document/d/17GaW4rLvn0BOYTQZ_IoBwmAk0m-Y-7h-9AuixRNJmIw/edit?usp=sharing)
+- [Estrategia de pruebas](https://drive.google.com/file/d/1BJRtwGjxyaLJ8KuueY2KlB2cpvt3mH1w/view?usp=sharing)
                        
