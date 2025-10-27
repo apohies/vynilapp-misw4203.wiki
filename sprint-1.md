@@ -1,3 +1,10 @@
+## Restrospectiva inception:
+
+- [video](https://drive.google.com/file/d/1lSNC4OBAU6_zyT8pAB0v89u4jQTBpU-W/view?usp=sharing)
+
+<img width="1301" height="768" alt="image" src="https://github.com/user-attachments/assets/f87684f9-092e-43e2-b752-4dfd61c43213" />
+
+
 ## Planeación:
 
 |Sprint| Historias de usuario a desarrollar|
