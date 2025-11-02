@@ -11,3 +11,43 @@
 
 ## Diagrama de clases
 <img width="1681" height="1681" alt="Class Diagram VinylApp drawio" src="https://github.com/user-attachments/assets/e24de3da-f119-457c-95b9-2277b8ebb5ff" />
+
+## Diagrama de estructura del repositorio
+```
+com/uniandes/vynilapp
+├── model
+│   ├── Artist.kt
+│   ├── ArtistAlbum.kt
+│   ├── Collector.kt
+│   ├── PerformerPrizes.kt
+│   ├── dto
+│   │   ├── ArtistDto.kt
+│   │   ├── ArtistAlbumDto.kt
+│   │   ├── CollectorDto.kt
+│   │   └── PerformerPrizesDto.kt
+│   ├── network
+│   │   └── ApiService.kt
+│   ├── repository
+│   │   ├── AlbumRepository.kt
+│   │   └── ArtistRepository.kt
+│   └── services
+│       ├── AlbumServiceAdapter.kt
+│       └── ArtistServiceAdapter.kt
+│
+├── viewModels
+│   ├── albums
+│   │   ├── AlbumViewModel.kt
+|   |   └── (other album-related VM files)
+│   ├── collectors
+│   │   ├── CollectorViewModel.kt
+|   |   └── (other album-related VM files)
+│   └── artists
+│       ├── ArtistViewModel.kt        
+│       └── (other artist-related VM files)
+│
+└── views
+    ├── ArtistActivity.kt           
+    ├── AlbumDetailActivity.kt
+    ├── MainActivity.kt
+    └── (other UI composables / screens)
+```
