@@ -6,9 +6,6 @@
 ## Video de reunión semana 2.
 [semana2](https://drive.google.com/file/d/1fkZaQ7pbcMU-22XB_lMNKu9pbdepg9c4/view?usp=drive_link)
 
-## Video de reunión semana 3.
-[semana3](https://drive.google.com/file/d/1ZSkgEG4ZMy1yCN6DtniWJiDrmiH80902/view?usp=sharing)
-
 ## Integrantes
 
 | Nombres | Apellidos | Correo | Usuario de Github |
