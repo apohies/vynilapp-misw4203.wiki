@@ -1,6 +1,10 @@
 # Diseño arquitectónico
 
+## Modelo de dominio
+<img width="761" height="511" alt="Modelo de dominio drawio" src="https://github.com/user-attachments/assets/67b626d8-8665-47e8-b4a9-b2af39d6f69f" />
+
 ## Diagrama de componentes
+
 <img width="851" height="201" alt="VinylAppComponent drawio" src="https://github.com/user-attachments/assets/3a9a3ceb-62b4-415a-ab86-d267e9e2ecbc" />
 
 ## Diagrama de despliegue
