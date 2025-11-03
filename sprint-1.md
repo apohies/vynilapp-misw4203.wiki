@@ -48,3 +48,7 @@ Las pruebas desarrolladas se pueden encontrar (https://github.com/apohies/vynila
 ### Pruebas E2E
 
 Las pruebas end to end mencionadas en el documento se desarrollan correctamente y se ejecutan sin fallas. La evidencia de ejecución se puede encontrar a continuación:
+
+<img width="1882" height="1062" alt="image" src="https://github.com/user-attachments/assets/db261e25-6caa-4293-a942-9a760e835ade" />
+
+* Nota: En la imagen se puede ver el fallo de 1 única prueba, sin embargo tras re ejecutar la misma prueba múltiples veces no fue posible reproducir el error. Por este motivo se concluye que se trata de un escenario de prueba "flaky" que puede ser causado por desincronización. 
