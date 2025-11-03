@@ -27,5 +27,6 @@
 
 ## Documentos
 
-- [Estrategia de pruebas](https://drive.google.com/file/d/1BJRtwGjxyaLJ8KuueY2KlB2cpvt3mH1w/view?usp=sharing)
+- [estrategia-de-pruebas.pdf](https://github.com/user-attachments/files/23293780/estrategia-de-pruebas.pdf)
+
                        
