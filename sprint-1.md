@@ -28,3 +28,23 @@ Nota: Stiven Cardona Monsalve fue el encargado de diligenciar esta información 
 ## APK
 
 - [Descarga el apk aca](https://drive.google.com/file/d/1N5IGqCk6Y6qUFgPFqBTVNP2A2gveOBBS/view?usp=sharing)
+
+## Resultados de las pruebas
+
+### Pruebas unitarias
+Se desarrollan 68 pruebas unitarias para cubrir los elementos que implementan algún tipo de lógica de negocio (Repositories, ViewModels, Service Adapters). Las 68 pruebas se ejecutan correctamente y la evidencia se puede encontrar a continuación:
+<img width="1775" height="598" alt="image" src="https://github.com/user-attachments/assets/4944e687-9f6a-423f-94c3-7d84a7561749"/>
+
+La cobertura para los diferente paquetes es la siguiente:
+
+1. Para la capa de modelo:
+<img width="437" height="202" alt="image" src="https://github.com/user-attachments/assets/43fb4a08-a63f-4e93-acc5-ee919bd2a4eb" />
+
+2. Para la capa ViewModel:
+<img width="546" height="87" alt="image" src="https://github.com/user-attachments/assets/0e62aaf1-a67a-4b59-afe6-daa013186e5a" />
+
+Las pruebas desarrolladas se pueden encontrar (https://github.com/apohies/vynilapp-misw4203/tree/main/app/src/test)[aquí].
+
+### Pruebas E2E
+
+Las pruebas end to end mencionadas en el documento se desarrollan correctamente y se ejecutan sin fallas. La evidencia de ejecución se puede encontrar a continuación:
