@@ -27,7 +27,7 @@ Nota: Stiven Cardona Monsalve fue el encargado de diligenciar esta información 
 
 ## APK
 
-- [Descarga el apk aca](https://drive.google.com/file/d/1N5IGqCk6Y6qUFgPFqBTVNP2A2gveOBBS/view?usp=sharing)
+- [Descarga el apk aca](https://github.com/apohies/vynilapp-misw4203/blob/main/app-debug.apk)
 
 ## Resultados de las pruebas
 
