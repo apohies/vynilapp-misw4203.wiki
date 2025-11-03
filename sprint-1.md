@@ -46,9 +46,21 @@ La cobertura para los diferente paquetes es la siguiente:
 Las pruebas desarrolladas se pueden encontrar (https://github.com/apohies/vynilapp-misw4203/tree/main/app/src/test)[aquí].
 
 ### Pruebas E2E
-
 Las pruebas end to end mencionadas en el documento se desarrollan correctamente y se ejecutan sin fallas. La evidencia de ejecución se puede encontrar a continuación:
 
 <img width="1882" height="1062" alt="image" src="https://github.com/user-attachments/assets/db261e25-6caa-4293-a942-9a760e835ade" />
 
-* Nota: En la imagen se puede ver el fallo de 1 única prueba, sin embargo tras re ejecutar la misma prueba múltiples veces no fue posible reproducir el error. Por este motivo se concluye que se trata de un escenario de prueba "flaky" que puede ser causado por desincronización. 
+* Nota: En la imagen se puede ver el fallo de 1 única prueba, sin embargo tras re ejecutar la misma prueba múltiples veces no fue posible reproducir el error. Por este motivo se concluye que se trata de un escenario de prueba "flaky" que puede ser causado por desincronización. Esto será revisado en el siguiente sprint. A continuación se muestra la misma prueba pasando.
+<img width="1855" height="903" alt="image" src="https://github.com/user-attachments/assets/a1763a7e-afb2-4202-89a0-efc79fdb96e7" />
+
+Las pruebas e2e desarrolladas se pueden encontrar en el siguiente directorio:
+https://github.com/apohies/vynilapp-misw4203/tree/main/app/src/androidTest/java/com/uniandes/vynilapp
+
+### Pruebas manuales
+
+Adicionalmente se realizaron validaciones manuales para validar el correcto funcionamiento de la aplicación. Al realizar estas validaciones se encontró un issue. Este se puede encontrar en el siguiente link:
+
+
+
+###
+
