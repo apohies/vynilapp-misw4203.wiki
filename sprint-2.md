@@ -1,1 +1,15 @@
-data.
+## Retrospectiva Sprint 1
+
+- [video](https://drive.google.com/file/d/1CpSMTsQ8zuaVyxvY07roloTzkgj8eJG_/view?usp=sharing)
+
+![Retro Mobiles - Iteracion 2](https://github.com/user-attachments/assets/77eeed9c-bf93-4480-9af5-03744cd27fdd)
+
+## Planeación:
+
+|Sprint| Historias de usuario a desarrollar|
+|------|-----------------------------------|
+|Sprint 2|[HU05](https://github.com/users/apohies/projects/6?pane=issue&itemId=134186995&issue=apohies%7Cvynilapp-misw4203%7C14), [HU06](https://github.com/users/apohies/projects/6/views/1?pane=issue&itemId=134187061&issue=apohies%7Cvynilapp-misw4203%7C15), [HU07](https://github.com/users/apohies/projects/6/views/1?pane=issue&itemId=134187133&issue=apohies%7Cvynilapp-misw4203%7C16), [HU09](https://github.com/users/apohies/projects/6/views/1?pane=issue&itemId=134187295&issue=apohies%7Cvynilapp-misw4203%7C18)|
+
+## Video de reunión semana 5.
+
+[semana5]()
