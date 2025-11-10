@@ -10,6 +10,6 @@ Para la iteración 2 se desarrollaran las funcionalidades correspondientes a lis
 * E017 - Crear comentario: La aplicación se inicia correctamente. Una vez el contenido inicial se encuentra cargado, probar que se pueda navegar a la pantalla de álbumes y que posteriormente se pueda navegar al detalle de un álbum. Una vez en el detalle del álbum, si se llena el campo correspondiente correctamente, se debe poder añadir un comentario a un álbum.
 
 ## Pruebas de desempeño
-Para analizar el desempeño de la aplicación en los dispositivos Android se realizaran 2 actividades:
+Para analizar el desempeño de la aplicación en los dispositivos Android se realizarán 2 actividades:
 1. En primer lugar, se utilizará la funcionalidad de Android linter con el objetivo de buscar posibles malas prácticas al momento de desarrollar las funcionalidades. Posterior a esto, se buscará corregir la mayor cantidad de smells posibles correspondientes a desempeño.
 2. En segundo lugar, se utilizará la funcionalidad de profiling de Android Studio, después de haber cargado una gran cantidad de datos al backend de la aplicación. Con el profiling, se buscará encontrar posibles clases o funcionalidades "greedy" en lo respectivo a uso de Memoria y CPU. En caso de encontrarse alguna ocurrencia se priorizará su corrección. 
