@@ -4,6 +4,13 @@
 
 ![Retro Mobiles - Iteracion 2](https://github.com/user-attachments/assets/77eeed9c-bf93-4480-9af5-03744cd27fdd)
 
+### Velocity Chart
+<img width="1328" height="848" alt="image" src="https://github.com/user-attachments/assets/a5c54837-ae4b-4eed-982d-565ae1fea52a" />
+
+### BurnUp chart after sprint 1
+<img width="1256" height="627" alt="image" src="https://github.com/user-attachments/assets/a8c2b164-4372-40ac-a9e4-f5867203635e" />
+
+
 ## Planeación:
 
 |Sprint| Historias de usuario a desarrollar|
