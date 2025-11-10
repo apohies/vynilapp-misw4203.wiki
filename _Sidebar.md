@@ -26,6 +26,7 @@
 - [Arquitectonico](https://github.com/apohies/vynilapp-misw4203/wiki/Diseño-arquitectonico)
 
 ## Documentos
-- [estrategia-de-pruebas.pdf](https://github.com/user-attachments/files/23294874/estrategia-de-pruebas.pdf)
+- [estrategia-de-pruebas-iter-1.pdf](https://github.com/user-attachments/files/23294874/estrategia-de-pruebas.pdf)
+- [estrategia-de-pruebas-iter-2](https://github.com/apohies/vynilapp-misw4203/wiki/Estrategia-de-pruebas-iteraci%C3%B3n-2)
 
                        
