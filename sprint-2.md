@@ -34,4 +34,4 @@ Se adjunta enlace a la pull request que se creó resolviendo más de 20 errores 
 
 [pr-link](https://github.com/apohies/vynilapp-misw4203/pull/33)
 
-*Nota:* En el link del pr se puede encontrar un summary con el detalle de los errores de lint que se arreglaron
+**Nota:** En el link del pr se puede encontrar un summary con el detalle de los errores de lint que se arreglaron
