@@ -20,3 +20,6 @@
 ## Video de reunión semana 5.
 
 [semana5](https://drive.google.com/file/d/1mhaIYJtuYjuzX5ibk4mElP3xHl7q3g4X/view?usp=sharing)
+
+## Video de reunion semana 6.
+[semana6](https://drive.google.com/file/d/1EuMXOKJ2hn01WXd0P39d4ErBzZEClM_N/view?usp=sharing)
