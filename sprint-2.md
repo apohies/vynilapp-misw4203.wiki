@@ -21,5 +21,17 @@
 
 [semana5](https://drive.google.com/file/d/1mhaIYJtuYjuzX5ibk4mElP3xHl7q3g4X/view?usp=sharing)
 
-## Video de reunion semana 6.
+## Video de reunión semana 6.
 [semana6](https://drive.google.com/file/d/1EuMXOKJ2hn01WXd0P39d4ErBzZEClM_N/view?usp=sharing)
+
+## Detalle microptimizaciones
+
+Se adjunta enlace a la pull request que se creó resolviendo más de 20 errores de lint que se detectaron gracias a la herramienta que ya viene con Android Studio, ejecutando el comando:
+
+```bash
+./gradlew lint
+```
+
+[pr-link](https://github.com/apohies/vynilapp-misw4203/pull/33)
+
+*Nota:* En el link del pr se puede encontrar un summary con el detalle de los errores de lint que se arreglaron
