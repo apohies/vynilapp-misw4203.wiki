@@ -64,4 +64,4 @@ https://github.com/apohies/vynilapp-misw4203/tree/main/app/src/androidTest/java/
 
 ### Pruebas manuales
 
-Adicionalmente se realizaron validaciones manuales para validar el correcto funcionamiento de la aplicación. Al realizar estas validaciones se encontró un issue.
+Adicionalmente se realizaron validaciones manuales para validar el correcto funcionamiento de la aplicación. Al realizar estas validaciones no se encontraron nuevos issues.
