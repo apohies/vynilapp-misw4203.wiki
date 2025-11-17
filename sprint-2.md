@@ -65,3 +65,11 @@ https://github.com/apohies/vynilapp-misw4203/tree/main/app/src/androidTest/java/
 ### Pruebas manuales
 
 Adicionalmente se realizaron validaciones manuales para validar el correcto funcionamiento de la aplicación. Al realizar estas validaciones no se encontraron nuevos issues.
+
+## Perfilamiento
+
+Se realiza el perfilamiento de la app utilizando Android Studio. Se revisan diferentes métricas tal como uso de memoria, uso de CPU y actividades de Red. La información encontrada se puede encontrar a continuación:
+
+### Uso de CPU
+<img width="1851" height="731" alt="image" src="https://github.com/user-attachments/assets/08fcccd9-db87-4df5-8651-7200dbaa7adc" />
+Al realizar el perfilamiento correspondiente al uso de CPU, no se observaron altos picos de uso de CPU y el mayor valor de consumo fue del 18% cómo se puede observar en la gráfica superior. En base a esto se concluye que no hay cuellos de botella que puedan causar problemas de "CPU hogging".
