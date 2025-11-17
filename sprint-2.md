@@ -72,7 +72,7 @@ Adicionalmente se realizaron validaciones manuales para validar el correcto func
 
 ## Perfilamiento
 
-Se realiza el perfilamiento de la app utilizando Android Studio. Se revisan diferentes métricas tal como uso de memoria, uso de CPU y actividades de Red. La información encontrada se puede encontrar a continuación:
+Se realiza el perfilamiento de la app utilizando Android Studio. Se revisan diferentes métricas tal como uso de memoria y uso de CPU. La información encontrada se puede encontrar a continuación:
 
 ### Uso de CPU
 <img width="1851" height="731" alt="image" src="https://github.com/user-attachments/assets/08fcccd9-db87-4df5-8651-7200dbaa7adc" />
