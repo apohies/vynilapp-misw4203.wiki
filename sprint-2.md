@@ -36,6 +36,10 @@ Se adjunta enlace a la pull request que se creó resolviendo más de 20 errores 
 
 **Nota:** En el link del pr se puede encontrar un summary con el detalle de los errores de lint que se arreglaron
 
+## APK
+
+- [Descarga el apk aca](https://github.com/apohies/vynilapp-misw4203/blob/main/apks/semana-6/app-debug.apk)
+
 ## Resultados de las pruebas
 
 ### Pruebas unitarias
