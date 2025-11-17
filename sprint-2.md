@@ -77,3 +77,7 @@ Se realiza el perfilamiento de la app utilizando Android Studio. Se revisan dife
 ### Uso de CPU
 <img width="1851" height="731" alt="image" src="https://github.com/user-attachments/assets/08fcccd9-db87-4df5-8651-7200dbaa7adc" />
 Al realizar el perfilamiento correspondiente al uso de CPU, no se observaron altos picos de uso de CPU y el mayor valor de consumo fue del 18% cómo se puede observar en la gráfica superior. En base a esto se concluye que no hay cuellos de botella que puedan causar problemas de "CPU hogging".
+
+### Uso de Memoria
+<img width="1801" height="783" alt="image" src="https://github.com/user-attachments/assets/6be7349f-db44-4985-b45a-74ebcab55075" />
+Al realizar el perfilamiento correspondiente al uso de memoria, se puede observar que la memoria utilizada por la app al navegar por las diferente actividades de la aplicación, no excede los 8MB de memoria.
