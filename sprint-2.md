@@ -80,6 +80,8 @@ Al realizar el perfilamiento correspondiente al uso de CPU, no se observaron alt
 
 ### Uso de Memoria
 <img width="1801" height="783" alt="image" src="https://github.com/user-attachments/assets/6be7349f-db44-4985-b45a-74ebcab55075" />
+<img width="1798" height="467" alt="image" src="https://github.com/user-attachments/assets/5e46fb0c-3365-42e6-83f5-5df1308a098b" />
+
 Al realizar el perfilamiento correspondiente al uso de memoria, se puede observar que la memoria asignada por la app al navegar por las diferentes actividades de la aplicación es de 256MB. De estos 256 MB, únicamente 13,6MB corresponden a asignaciones del Java, mientras que alrededor de 92MB corresponden a asignaciones nativas. Finalmente, alrededor de 131MB corresponden a otros recursos, cómo lo pueden ser imágenes y demás recursos visuales usados por la aplicación. No obstante aunque esta es la memoria que está virtualmente asignada, al perfilar el dispositivo, se puede ver que la memoria real utilizada es de 128MB y este valor es consistente durante el uso de la app. Esto se puede ver a continuación:
 <br>
 <img width="892" height="231" alt="image" src="https://github.com/user-attachments/assets/922b55ed-c7e2-4691-bb86-0498f02b962e" />
