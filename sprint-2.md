@@ -38,7 +38,7 @@ Se adjunta enlace a la pull request que se creó resolviendo más de 20 errores 
 
 ## APK
 
-- [Descarga el apk aca](https://github.com/apohies/vynilapp-misw4203/blob/main/apks/semana-6/app-debug.apk)
+- [Descarga el apk aca](https://github.com/apohies/vynilapp-misw4203/blob/main/apks/semana-6)
 
 ## Resultados de las pruebas
 
