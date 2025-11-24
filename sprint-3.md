@@ -1,5 +1,6 @@
 ## Retrospectiva Sprint 2
 
+[video](https://drive.google.com/file/d/1sAMapoU39eYvHbaDjjnVT0b46cGg82hB/view)
 ![Retro Mobiles](https://github.com/user-attachments/assets/7c16c3cc-0a66-41e9-8802-064d2d0303c5)
 
 ## Velocity Chart Sprint 2
