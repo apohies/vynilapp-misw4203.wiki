@@ -9,5 +9,9 @@
 ## BurnUp Chart Sprint 2
 <img width="1257" height="615" alt="image" src="https://github.com/user-attachments/assets/f22b942b-4937-4baf-a97d-8be0fba466cc" />
 
+## Video de reunión semana 7.
+
+[semana7](https://drive.google.com/file/d/17CfDefSBkE9rHL4pY4pNaI4rpLAhRwTz/view)
+
 ### Análisis de velocity
 Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity constante y se han podido entregar todas las historias de usuario a las que se ha comprometido. De acuerdo con esto la decisión del equipo es mantener el velocity, sin embargo de acuerdo con lo planeado por el equipo al inicio del proyecto únicamente hay una historia pendiente para lograr el total de 9 que se deseaba realizar en un inicio. En base a esto, el equipo desarrollará esta única historia en el sprint 3.
