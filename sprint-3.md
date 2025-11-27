@@ -15,3 +15,29 @@
 
 ### Análisis de velocity
 Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity constante y se han podido entregar todas las historias de usuario a las que se ha comprometido. De acuerdo con esto la decisión del equipo es mantener el velocity, sin embargo de acuerdo con lo planeado por el equipo al inicio del proyecto únicamente hay una historia pendiente para lograr el total de 9 que se deseaba realizar en un inicio. En base a esto, el equipo desarrollará esta única historia en el sprint 3.
+
+## Resultados de pruebas
+
+### Pruebas aleatorias
+|Id|Resultado|Semilla|Issues|
+|--|---------|-------|------|
+|PA01||||
+|PA02||||
+|PA03||||
+|PA04||||
+|PA05||||
+|PA06||||
+|PA07||||
+|PA08||||
+|PA09||||
+|PA10||||
+|PA11||||
+|PA12||||
+|PA13||||
+|PA14||||
+|PA15||||
+|PA16||||
+|PA17||||
+|PA18||||
+|PA19||||
+|PA20||||
