@@ -41,3 +41,5 @@ Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity c
 |PA18|Éxitoso|3558||<img width="607" height="48" alt="image" src="https://github.com/user-attachments/assets/bd519b29-e467-4ec2-9c96-589aa7ffafe3" />|
 |PA19|Éxitoso|4242||<img width="617" height="46" alt="image" src="https://github.com/user-attachments/assets/3566d7d3-7cc1-4d90-a973-a8d103235030" />|
 |PA20|Éxitoso|1515||<img width="625" height="52" alt="image" src="https://github.com/user-attachments/assets/6f6b7263-07ce-4f69-b65e-ce28b4fe9cf6" />|
+
+Después de ejecutar las pruebas aleatorias no se encuentra ningún caso en el que se de lugar a un crash causado por eventos aleatorios. Únicamente se ven casos en los que puede fallar la inyección de algunos eventos debido a que la aplicación se encuentra en un estado de carga. En base a esto no se crea ningún issue y se concluye que las ejecuciones fueron exitosas.
