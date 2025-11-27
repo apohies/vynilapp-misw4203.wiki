@@ -26,11 +26,11 @@ Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity c
 |PA03|Éxitoso|1010||<img width="617" height="48" alt="image" src="https://github.com/user-attachments/assets/8fd75dd5-bb01-4ddf-ab2b-86eaae0521ac" />|
 |PA04|Éxitoso|1330||<img width="615" height="47" alt="image" src="https://github.com/user-attachments/assets/663c084a-0c19-40f4-a39e-3713ef7d8de9" />|
 |PA05|Éxitoso|2222||<img width="612" height="55" alt="image" src="https://github.com/user-attachments/assets/50409477-cb2c-495f-8cc8-a950371520fd" />|
-|PA06|||||
-|PA07|||||
-|PA08|||||
-|PA09|||||
-|PA10|||||
+|PA06|Éxitoso|8080||<img width="628" height="65" alt="image" src="https://github.com/user-attachments/assets/25ecf2ca-c1c6-4ae3-ab1a-a05c28efb024" />|
+|PA07|Éxitoso|8888||<img width="616" height="48" alt="image" src="https://github.com/user-attachments/assets/a903980f-4469-4ea3-a637-6da3f1b7f8b2" />|
+|PA08|Éxitoso|5201||<img width="837" height="77" alt="image" src="https://github.com/user-attachments/assets/b4efe927-f58b-4400-a5b6-c8b513cecbc1" />|
+|PA09|Éxitoso|5599||<img width="602" height="65" alt="image" src="https://github.com/user-attachments/assets/0a68e513-910a-4a83-a370-51d874c3b81f" />|
+|PA10|Éxitoso|7831||<img width="600" height="43" alt="image" src="https://github.com/user-attachments/assets/68ab4500-60e5-4f86-b846-1d5d3aa9e7c9" />|
 |PA11|||||
 |PA12|||||
 |PA13|||||
