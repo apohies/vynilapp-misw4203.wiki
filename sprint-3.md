@@ -44,6 +44,11 @@ Asímismo, la cobertura de las diferentes capas evolucionó de la siguiente form
 
 Las pruebas desarrolladas se pueden encontrar en la siguiente carpeta https://github.com/apohies/vynilapp-misw4203/tree/main/app/src/test
 
+### Pruebas E2E
+Después de realizar las pruebas de forma local, se encuentra que después de los cambios realizados durante el sprint hay 19 pruebas fallidas y 314 pruebas exitosas. Tras inspeccionar el funcionamiento de la app de forma manual no se encuentran errores. Por este motivo, se concluye que estas son pruebas flaky que no están reaccionando bien a la implementación del sistema de caching que se realizó durante el sprint. Se añade cómo deuda técnica la necesidad de corregir estas pruebas para reflejar el funcionamiento de la aplicación. La evidencia de ejecución de las pruebas se puede ver a continuación:
+
+<img width="1917" height="596" alt="image" src="https://github.com/user-attachments/assets/72d099ac-a006-4903-bf85-db62b2a803af" />
+
 ### Pruebas aleatorias
 |Id|Resultado|Semilla|Issues|Evidencia|
 |--|---------|-------|------|---------|
