@@ -24,7 +24,11 @@ Esta bitácora corresponde a la sesión llevada a cabo el pasado miércoles 26 d
 |Andrés Gómez|Andrés ya finalizó su tarea de implementar caché en algunos de los flujos|Se compromete a estar disponible para cualquier tarea extra que surja|
 |Stiven Cardona|Se encuentra aún realizando los análisis de accesibilidad no tiene ningún bloqueo|Se compromete a agregar un análisis y corregir errores de accesibilidad para el sábado|
 
-### Análisis de velocity
+## APK
+
+- [Descarga el apk aca](https://github.com/apohies/vynilapp-misw4203/app-debug.apk)
+
+## Análisis de velocity
 Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity constante y se han podido entregar todas las historias de usuario a las que se ha comprometido. De acuerdo con esto, la decisión del equipo es mantener el velocity; sin embargo, de acuerdo con lo planeado por el equipo al inicio del proyecto, únicamente hay una historia pendiente para lograr el total de 9 que se deseaba realizar en un inicio. En base a esto, el equipo desarrollará esta única historia en el sprint 3.
 
 ## Resultados de pruebas
