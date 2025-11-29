@@ -61,6 +61,10 @@ No se encuentra un uso elevado de la CPU, pues al recorrer las diferentes activi
 En cuánto a uso de memoria virtual, se observa que la app incrementa su uso a 280MB, es decir que con respecto al sprint anterior, el uso aumento en alrededor de 60MB. Sin embargo, este aumento es esperado considerando 2 factores principales: En primer lugar, ahora se realiza caching del listado de álbumes de forma local, lo cuál incrementará el uso de memoria. En segundo lugar, se incrementó la cantidad de datos utilizados en las pruebas en cuánto a álbumes, canciones y comentarios. En base a esto se concluye que el aumento es esperado mas no representa un aumento preocupante en cuánto a uso de memoria. La evidencia del perfilamiento se puede encontrar a continuación:
 <img width="1820" height="321" alt="image" src="https://github.com/user-attachments/assets/3d85f698-b2e9-4eeb-97cf-97a10698c95e" />
 
+Finalmente, al analizar el uso de memoria real, se observa que el consumo real es de 256MB,
+<img width="1317" height="872" alt="image" src="https://github.com/user-attachments/assets/5ab19caa-0d51-4f7c-a7f6-4c192c694a69" />
+
+
 
 ### Pruebas aleatorias
 |Id|Resultado|Semilla|Issues|Evidencia|
