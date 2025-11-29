@@ -43,3 +43,23 @@ Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity c
 |PA20|Éxitoso|1515||<img width="625" height="52" alt="image" src="https://github.com/user-attachments/assets/6f6b7263-07ce-4f69-b65e-ce28b4fe9cf6" />|
 
 Después de ejecutar las pruebas aleatorias no se encuentra ningún caso en el que se de lugar a un crash causado por eventos aleatorios. Únicamente se ven casos en los que puede fallar la inyección de algunos eventos debido a que la aplicación se encuentra en un estado de carga. En base a esto no se crea ningún issue y se concluye que las ejecuciones fueron exitosas.
+
+## Pruebas de exploración sistemática
+Para ejecutar las pruebas de exploración sistemática se utiliza la herramienta Robo de Google Firebase Cloud. Una vez ejecutada la prueba no se encontró ningún tipo de crash en al aplicación, los resultados se pueden ver a continuación.
+
+<img width="797" height="160" alt="image" src="https://github.com/user-attachments/assets/590f4fa2-ced3-436d-b7ff-636a892a9aef" />
+
+El árbol de exploración obtenido fue el siguiente
+<img width="1130" height="891" alt="image" src="https://github.com/user-attachments/assets/a01011b8-a6b1-4a0b-b943-c781bd968157" />
+
+En las métricas de rendimiento se puede ver que el uso de CPU en ningún momento superó el 16% y que el uso máximo de la memoria RAM fue de 245KB. Las gráficas obtenidas se pueden ver a continuación:
+<img width="1427" height="553" alt="image" src="https://github.com/user-attachments/assets/5ed190d1-7ac3-4010-96d7-b8b19a7b7672" />
+
+Finalmente, se encontraron 2 issues menores de accesibilidad. Estos se registran en Github correspondientemente.
+<img width="1162" height="360" alt="image" src="https://github.com/user-attachments/assets/08c80603-52c2-41b5-9f58-c9e1c41fccb0" />
+
+1. https://github.com/apohies/vynilapp-misw4203/issues/44
+2. https://github.com/apohies/vynilapp-misw4203/issues/45
+
+
+
