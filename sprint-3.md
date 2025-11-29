@@ -18,6 +18,21 @@ Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity c
 
 ## Resultados de pruebas
 
+### Pruebas unitarias
+Tras concluir el sprint, se ejecutan nuevamente las pruebas unitarias. En este caso se puede observar que el número de pruebas aumenta a 105 y todas se ejecutan correctamente, los resultados de la ejecución se pueden ver a continuación.
+
+<img width="788" height="112" alt="image" src="https://github.com/user-attachments/assets/c21c6707-3e90-407d-b436-69cfc25606c8" />
+
+Asímismo, la cobertura de las diferentes capas evolucionó de la siguiente forma:
+
+#### Para la capa de modelo
+<img width="501" height="247" alt="image" src="https://github.com/user-attachments/assets/c470fd62-6c19-4526-8a36-cc00d87b67cb" />
+
+#### Para la capa de ViewModel
+<img width="458" height="122" alt="image" src="https://github.com/user-attachments/assets/0ff1cd5a-0bed-4a6c-afa9-fadb5ef1ecd6" />
+
+Las pruebas desarrolladas se pueden encontrar en la siguiente carpeta https://github.com/apohies/vynilapp-misw4203/tree/main/app/src/test
+
 ### Pruebas aleatorias
 |Id|Resultado|Semilla|Issues|Evidencia|
 |--|---------|-------|------|---------|
