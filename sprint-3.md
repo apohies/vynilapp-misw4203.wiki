@@ -13,8 +13,19 @@
 
 [semana7](https://drive.google.com/file/d/17CfDefSBkE9rHL4pY4pNaI4rpLAhRwTz/view)
 
+## Bitácora reunión semana 8.
+
+Esta bitácora corresponde a la sesión llevada a cabo el pasado miércoles 26 de noviembre
+
+|Integrante|Reporte|Compromisos|
+|----------|-------|-----------|
+|Juan Manuel|Estuvo avanzando en la tarea de realizar las pruebas exploratorias, no presenta retrasos ni bloqueos| Se compromete a dejar el reporte listo para antes del sábado|
+|Miguel Ángel|Se encuentra aún ejecutando la última HU que teníamos en el roadmap, no tiene bloqueos| Se compromete a dejarla implementada antes del sábado|
+|Andrés Gómez|Andrés ya finalizó su tarea de implementar caché en algunos de los flujos|Se compromete a estar disponible para cualquier tarea extra que surja|
+|Stiven Cardona|Se encuentra aún realizando los análisis de accesibilidad no tiene ningún bloqueo|Se compromete a agregar un análisis y corregir errores de accesibilidad para el sábado|
+
 ### Análisis de velocity
-Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity constante y se han podido entregar todas las historias de usuario a las que se ha comprometido. De acuerdo con esto la decisión del equipo es mantener el velocity, sin embargo de acuerdo con lo planeado por el equipo al inicio del proyecto únicamente hay una historia pendiente para lograr el total de 9 que se deseaba realizar en un inicio. En base a esto, el equipo desarrollará esta única historia en el sprint 3.
+Durante los 2 sprints ya terminados, el equipo ha logrado mantener un velocity constante y se han podido entregar todas las historias de usuario a las que se ha comprometido. De acuerdo con esto, la decisión del equipo es mantener el velocity; sin embargo, de acuerdo con lo planeado por el equipo al inicio del proyecto, únicamente hay una historia pendiente para lograr el total de 9 que se deseaba realizar en un inicio. En base a esto, el equipo desarrollará esta única historia en el sprint 3.
 
 ## Resultados de pruebas
 
@@ -76,7 +87,9 @@ Finalmente, se encontraron 2 issues menores de accesibilidad. Estos se registran
 1. https://github.com/apohies/vynilapp-misw4203/issues/44
 2. https://github.com/apohies/vynilapp-misw4203/issues/45
 
-## Resultados del analisis de accesibilidad
+## Resultados del análisis de accesibilidad
+
+**NOTA:** El análisis de accesibilidad, fue realizado con la aplicación Test de Accesibilidad de la Play Store recomendada en el codelab de la semana 7
 
 |           Reportes                   |                        Screenshots                               |     PR Or Issue        |
 |:-------------------------------------|:-----------------------------------------------------------------|:----------------|
