@@ -49,6 +49,15 @@ Después de realizar las pruebas de forma local, se encuentra que después de lo
 
 <img width="1917" height="596" alt="image" src="https://github.com/user-attachments/assets/72d099ac-a006-4903-bf85-db62b2a803af" />
 
+### Profiling
+Una vez finalizado el sprint se realizó el profiling correspondiente. Los resultados obtenidos fueron los siguientes:
+<img width="1311" height="615" alt="image" src="https://github.com/user-attachments/assets/7356e12c-26c2-49a6-8dc1-f30c20f47ace" />
+No se encuentra un uso elevado de la CPU, pues al recorrer las diferentes actividades el pico máximo de uso de CPU fue del 41% y fue por soló un instante, posteriormente, la aplicación retornó a un uso de CPU normal.
+
+En cuánto a uso de memoria virtual, se observa que la app incrementa su uso a 280MB, es decir que con respecto al sprint anterior, el uso aumento en alrededor de 60MB. Sin embargo, este aumento es esperado considerando 2 factores principales: En primer lugar, ahora se realiza caching del listado de álbumes de forma local, lo cuál incrementará el uso de memoria. En segundo lugar, se incrementó la cantidad de datos utilizados en las pruebas en cuánto a álbumes, canciones y comentarios. En base a esto se concluye que el aumento es esperado mas no representa un aumento preocupante en cuánto a uso de memoria. La evidencia del perfilamiento se puede encontrar a continuación:
+<img width="1820" height="321" alt="image" src="https://github.com/user-attachments/assets/3d85f698-b2e9-4eeb-97cf-97a10698c95e" />
+
+
 ### Pruebas aleatorias
 |Id|Resultado|Semilla|Issues|Evidencia|
 |--|---------|-------|------|---------|
